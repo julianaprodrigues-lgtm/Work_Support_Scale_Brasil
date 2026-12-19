@@ -16,18 +16,3 @@ This repository contains the supplementary material, anonymized dataset, analysi
 - **Alexsandro Luiz de Andrade** – Federal University of Espírito Santo (UFES), Vitória – ES, Brazil
 - **Mariana Ramos de Melo** – Federal University of Espírito Santo (UFES), Vitória – ES, Brazil
 
----
-
-## Repository Structure and Contents
-
-```text
-Work_Support_Scale_Brasil/
-├── dados/
-│   ├── banco_dados.csv
-│   └── dicionario_variaveis.xlsx  (or .csv / .md)
-├── tabelas/
-│   ├── Tabela_S1_descritivas.pdf  (or .xlsx / .docx)
-│   └── Tabela_S2_cargas_bifatorial.pdf
-├── scripts/
-│   └── analise_bifatorial.R       (or .sps / .inp)
-└── README.md
